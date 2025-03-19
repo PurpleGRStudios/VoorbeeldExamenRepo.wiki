@@ -2,8 +2,8 @@
 **Below you can find all the links about our process and workflow:**
 
 * [boomboom](https://github.com/PurpleGRStudios/VoorbeeldExamenRepo/wiki/agile-planning)
-* [ts pmo]
-* [ts pmo]
-* [ts pmo]
-* [ts pno]
-* [ts pmo]
+* [ts pmo](https://github.com/PurpleGRStudios/VoorbeeldExamenRepo/wiki/agile-planning)
+* 
+* 
+* 
+* 
